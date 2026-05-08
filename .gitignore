@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# logs
+*.log
+
+# environment variables
+.env
+
+# build output (if using TypeScript or bundlers)
+dist/
+build/
+
+# misc
+.DS_Store
